@@ -11,13 +11,13 @@ Hi! I'm **harsha33983**. This is the central hub for my projects, experiments, a
 ### 📄 Resume Builder & Analyzer
 A web application to create, edit, and analyze professional resumes.  
 - **Features:** Modern UI, PDF export, resume analytics, skill matching.
-- **Tech stack:** (Add tech stack here, e.g., React, Node.js, Python)
+- **Tech stack:**  React, Node.js
 - **Repository:** [Resume Builder & Analyzer](https://github.com/harsha33983/resume-builder-analyzer)
 
 ### 🎬 Streamflix
 A streaming platform project inspired by popular OTT services.
 - **Features:** Browse movies/shows, user authentication, personalized recommendations.
-- **Tech stack:** (Add tech stack here, e.g., React, Express, MongoDB)
+- **Tech stack:** React, Express, MongoDB
 - **Repository:** [Streamflix](https://github.com/harsha33983/streamflix)
 
 ## 📁 More Projects
